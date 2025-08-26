@@ -59,7 +59,7 @@ using UriParser = Stratum.Core.UriParser;
 namespace Stratum.Droid.Activity
 {
     [Activity(Label = "@string/displayName", Theme = "@style/MainActivityTheme", MainLauncher = true,
-        Name = "com.stratumauth.app.MainActivity", Icon = "@mipmap/ic_launcher",
+        Name = "com.weigui.authenticator.MainActivity", Icon = "@mipmap/ic_launcher",
         WindowSoftInputMode = SoftInput.AdjustPan, 
         ConfigurationChanges = ConfigChanges.Orientation | ConfigChanges.ScreenSize,
         EnableOnBackInvokedCallback = true)]
