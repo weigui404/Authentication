@@ -21,7 +21,7 @@ namespace Stratum.Droid.Shared
             ["archlinux"] = Resource.Drawable.auth_archlinux,
             ["asuswebstorage"] = Resource.Drawable.auth_asuswebstorage,
             ["aws"] = Resource.Drawable.auth_aws,
-            ["azure"] = Resource.Drawable.auth_azure },
+            ["azure"] = Resource.Drawable.auth_azure,
             ["box"] = Resource.Drawable.auth_box,
             ["canva"] = Resource.Drawable.auth_canva,
             ["cloudflare"] = Resource.Drawable.auth_cloudflare,
